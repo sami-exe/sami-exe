@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./gear5.gif" width="600" alt="Gear 5 Luffy"/>
+</div>
+
 # Hey, I'm Sami Mohammad 👋
 
 **Computer Science Student | Aspiring Software Engineer**
